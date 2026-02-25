@@ -1,0 +1,114 @@
+   <!-- ============================================
+   manish_coder - index.html
+   ============================================  -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>manish_coder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Scanline overlay -->
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <!-- Particle canvas -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <span class="nav-logo">manish_coder<span class="cursor-blink">_</span></span>
+    <a href="https://github.com/manishcoderx" target="_blank" rel="noopener" class="nav-link">github</a>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-inner">
+      <p class="hero-pre">> initializing...</p>
+      <h1 class="hero-name" id="hero-name" aria-label="manish_coder"></h1>
+      <div class="hero-status">
+        <span class="prompt">> </span>
+        <span class="typed-text" id="typed"></span><span class="cursor-blink">|</span>
+      </div>
+      <div class="hero-tags">
+        <span class="tag">[ problem_solver ]</span>
+        <span class="tag">[ logic_explorer ]</span>
+        <span class="tag">[ lifelong_learner ]</span>
+      </div>
+    </div>
+
+    <div class="scroll-hint" aria-hidden="true">
+      <span>scroll</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- NARRATIVE -->
+  <section class="narrative" id="narrative">
+    <div class="section-inner">
+      <div class="section-label">// about</div>
+      <div class="narrative-grid">
+        <div class="narrative-left">
+          <div class="big-quote">"</div>
+        </div>
+        <div class="narrative-right">
+          <p class="narrative-main">
+            Curiosity is the only compiler that matters.
+          </p>
+          <p class="narrative-sub">
+            Currently exploring the <em>logic behind the machines</em> — one
+            problem at a time. Not chasing titles. Not collecting certificates.
+            Just trying to understand how things <em>actually</em> work.
+          </p>
+          <p class="narrative-sub">
+            A lifelong learner in progress. The journey is the point.
+          </p>
+          <div class="divider-line"></div>
+          <div class="stats">
+            <div class="stat">
+              <span class="stat-val">∞</span>
+              <span class="stat-key">lines_to_write</span>
+            </div>
+            <div class="stat">
+              <span class="stat-val">01</span>
+              <span class="stat-key">mindset</span>
+            </div>
+            <div class="stat">
+              <span class="stat-val">24/7</span>
+              <span class="stat-key">curious</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section" id="cta">
+    <div class="section-inner cta-inner">
+      <div class="section-label">// connect</div>
+      <p class="cta-text">The code doesn't lie.<br/>Come see the work.</p>
+      <a
+        href="https://github.com/manishcoderx"
+        target="_blank"
+        rel="noopener"
+        class="cta-btn"
+      >
+        <span class="btn-prefix">$</span>
+        <span>open github</span>
+        <span class="btn-arrow">→</span>
+      </a>
+      <p class="cta-note">github.com/manishcoderx</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <span>manish_coder &nbsp;·&nbsp; built in the terminal &nbsp;·&nbsp; <span id="year"></span></span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
